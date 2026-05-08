@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #4ea1c8;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 700px;
+}
+
+.todo-box {
+    background: white;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.input-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 15px;
+    font-size: 22px;
+    border: 2px solid #69b6db;
+    outline: none;
+    color: #777;
+}
+
+.input-box button {
+    width: 70px;
+    background: #69b6db;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    background: #eef6fb;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    color: #69b6db;
+}
+
+.bottom {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.count-box {
+    background: #e8e8e8;
+    padding: 12px 20px;
+    font-size: 18px;
+}
+
+.count-box span:first-child {
+    background: #8be03f;
+    padding: 12px 18px;
+    margin-right: 5px;
+}
+
+#removeBtn {
+    background: #69b6db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
